@@ -1,0 +1,24 @@
+.shop-container {
+	display: grid;
+	grid-template-columns: 4fr 1fr;
+}
+.product-container {
+	grid-template-columns: repeat(3, 1fr);
+	gap: 40px;
+	margin: 100px 50px;
+	display: grid;
+}
+.card-container {
+	background-color: rgb(230, 85, 27);
+	height: 60vh;
+	margin: 100px 20px;
+	border-radius: 10px;
+	padding: 20px 10px;
+	color: white;
+	position: fixed;
+	right: 0;
+}
+.card-container h6 {
+	text-align: center;
+	font-size: 22px;
+}

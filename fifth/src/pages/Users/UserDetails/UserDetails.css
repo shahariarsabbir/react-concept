@@ -1,0 +1,14 @@
+.userdetails-outer {
+	display: flex;
+	justify-content: center;
+	padding: 20px;
+	background-color: maroon;
+	color: white;
+	align-items: center;
+	margin: 0 auto;
+}
+.userdetails-inside {
+	text-align: center;
+	padding: 20px;
+	border: rgb(190, 8, 8) 1px solid;
+}

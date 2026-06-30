@@ -1,0 +1,32 @@
+.users {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-gap: 1rem;
+	margin-inline: 60px;
+}
+.user {
+	border: red solid 1px;
+	padding: 20px;
+}
+button {
+	background-color: maroon;
+	outline: none;
+	border: white;
+
+	padding: 7px;
+}
+button a {
+	color: white;
+	padding: 7px;
+	text-decoration: none;
+	font-size: larger;
+	border: white;
+}
+button:hover {
+	color: white;
+	border: white 1px white;
+}
+button a:hover {
+	color: #d0bdbd;
+	border: white 1px white;
+}

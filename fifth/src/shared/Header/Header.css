@@ -1,0 +1,15 @@
+.active {
+	color: red;
+}
+.navbar {
+	display: flex;
+	margin-inline: 60px;
+}
+a {
+	text-decoration: none;
+	color: black;
+	padding: 20px;
+}
+a:hover {
+	color: blue;
+}
