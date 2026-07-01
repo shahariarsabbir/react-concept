@@ -1,0 +1,71 @@
+.single-user {
+	background: linear-gradient(135deg, #73c8c1, #14b8a6);
+	color: white;
+
+	padding: 16px;
+	margin: 10px;
+
+	/* MOBILE FIRST */
+	width: 100%;
+	max-width: 320px;
+
+	border-radius: 14px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+
+	font-family: Arial, sans-serif;
+
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.2s ease;
+}
+
+/* hover effect */
+.single-user:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* title */
+.single-user h1 {
+	font-size: 1.4rem;
+	margin: 0;
+}
+
+/* text */
+.single-user p {
+	margin: 0;
+	font-size: 0.9rem;
+	opacity: 0.9;
+	line-height: 1.4;
+}
+
+/* address */
+.single-user address {
+	font-style: normal;
+	font-size: 0.85rem;
+	opacity: 0.8;
+	margin-top: 6px;
+}
+
+/* ===== TABLET ===== */
+@media (min-width: 640px) {
+	.single-user {
+		max-width: 350px;
+		padding: 18px;
+	}
+
+	.single-user h1 {
+		font-size: 1.6rem;
+	}
+}
+
+/* ===== DESKTOP ===== */
+@media (min-width: 1024px) {
+	.single-user {
+		max-width: 380px;
+	}
+}
